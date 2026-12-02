@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [3.150.3] - 2026-12-02
+
 ### Fixed
 
 - Product grid no longer goes blank for an instant on reload or direct navigation to a PLP. The ads wait is not re-armed for a search whose products are already on screen (`searchQuery.loading` flips back to `true` while a `fetchMore` or `refetch` is in flight), and the first render of `useMergeResults` always passes the incoming props through as-is.
